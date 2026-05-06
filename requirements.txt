@@ -1,0 +1,6 @@
+flask
+pandas
+numpy
+opencv-python-headless
+pillow
+pytesseract
